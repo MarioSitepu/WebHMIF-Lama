@@ -1,0 +1,76 @@
+@extends('layouts.master')
+
+@section('content')
+
+
+  <!-- Content Wrapper. Contains page content -->
+  <div class="content-wrapper">
+    <!-- Content Header (Page header) -->
+    <section class="content-header">
+      <div class="container-fluid">
+        <div class="row mb-2">
+          <div class="col-sm-6">
+            <h1>Update Setting</h1>
+          </div>
+          <div class="col-sm-6">
+            <ol class="breadcrumb float-sm-right">
+              <li class="breadcrumb-item"><a href="{{url('adminSetting')}}">Setting</a></li>
+              <li class="breadcrumb-item active">Update Setting</li>
+            </ol>
+          </div>
+        </div>
+      </div><!-- /.container-fluid -->
+    </section>
+
+    <!-- Main content -->
+    <section class="content">
+      <div class="container-fluid">
+        <div class="row">
+          <!-- left column -->
+          <div class="col-md-12">
+            <!-- general form elements -->
+            <div class="card card-primary">
+              <div class="card-header">
+              </div>
+              <!-- /.card-header -->
+              <!-- form start -->
+              <form action="{{url('adminSetting/'.$setting->id)}}" method="POST">
+                @csrf
+                @method('PUT')
+                <div class="card-body">
+                  <div class="form-group">
+                    <label for="key">Key <small class="text-danger">*</small></label>
+                    <input type="text" class="form-control @error('key') is-invalid @enderror" id="key" name="key" value="{{$setting->key}}" disabled>
+                    @error('key')
+                            <span class="invalid-feedback" role="alert">
+                                {{$message}}
+                            </span>
+                        @enderror
+                  </div>
+                  <div class="form-group">
+                    <label for="value">Value <small class="text-danger">*</small></label>
+                    <input type="text" class="form-control @error('value') is-invalid @enderror" id="value" name="value" value="{{$setting->value}}" placeholder="Masukkan value baru" maxlength="255">
+                    @error('value')
+                            <span class="invalid-feedback" role="alert">
+                                {{$message}}
+                            </span>
+                      @enderror
+                      <small>Maksimal 255 karakter</small>
+                  </div>
+                </div>
+                <!-- /.card-body -->
+
+                <div class="card-footer">
+                  <button type="submit" class="btn btn-primary" onclick="return confirm('Yakin ingin memperbarui data ini?')">Submit</button>
+                </div>
+              </form>
+            </div>
+            <!-- /.card -->
+        </div>
+        <!-- /.row -->
+      </div><!-- /.container-fluid -->
+    </section>
+    <!-- /.content -->
+  </div>
+    
+@endsection
