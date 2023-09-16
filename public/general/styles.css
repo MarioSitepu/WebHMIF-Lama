@@ -48,11 +48,11 @@ a:hover {
 
 @media (min-width: 1200px) {
     .carousel-inner.carousel-img img {
-        object-fit: fill;
+        object-fit: cover;
         height: 740px;
     }
     .carousel-inner.carousel-img.article img {
-        object-fit: fill;
+        object-fit: cover;
         height: 100%;
     }
 }
@@ -93,7 +93,7 @@ a:hover {
 # Navigation Menu
 --------------------------------------------------------------*/
 /**
-* Desktop Navigation 
+* Desktop Navigation
 */
 .navbar {
     padding: 0;
@@ -210,7 +210,7 @@ a:hover {
 }
 
 /**
-  * Mobile Navigation 
+  * Mobile Navigation
   */
 .mobile-nav-toggle {
     color: #222222;
