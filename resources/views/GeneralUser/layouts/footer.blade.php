@@ -1,5 +1,5 @@
 <footer id="footer" class="footer">
-    <div class="container text-center">
+    <div class="container text-left">
 
         {{-- style with 1 + (force breakpoints) rows --}}
         <div class="row row-sm-2 row-md-2 row-lg-3">
