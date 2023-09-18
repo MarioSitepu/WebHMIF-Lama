@@ -38,12 +38,16 @@ a:hover {
 }
 
 .myCarousel {
-    box-shadow: 0 22px 35px -12px rgb(213, 255, 202);
+    box-shadow: 0 22px 35px -12px rgb(202, 207, 255);
 }
 
 .carousel-inner.carousel-img img {
     object-fit: cover;
     border-radius: 12px;
+}
+
+.bg-home {
+    width: 100%;
 }
 
 @media all and (min-width: 768px) {
@@ -504,7 +508,7 @@ footer h5 {
 
 footer ul li {
     width: 100%;
-    padding: 3px 0
+    padding: 3px 0;
 }
 
 footer a {
@@ -664,15 +668,6 @@ hr.new5 {
 
 
 @media screen and (max-width: 768px) {
-    #footer {
-        width: 100vw;
-        height: 100vh;
-    }
-    #footer {
-        font-size: 1rem;
-        height: fit-content;
-    }
-
     footer ul li {
         width: 100%;
         padding: 1px;
