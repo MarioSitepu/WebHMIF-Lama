@@ -5,9 +5,8 @@
 
 @section('content')
 
-<div class="d-none d-sm-block" style=" position:absolute">
-        <object data="{{asset('/images/bg-home.svg')}}" type="image/svg+xml" class="bg-home">
-        </object>
+<div class="d-none d-sm-block">
+    <object data="{{asset('/images/bg-home.svg')}}" type="image/svg+xml" class="bg-home"></object>
 </div>
 
 {{-- content about HMIF --}}
@@ -73,6 +72,7 @@
 
 </section>
 
+
 <section class="container position-relative d-flex flex-column align-items-center justify-content-center">
     <p class="h1 text-center fw-bold mt-5 mb-5">Badan Kepengurusan</p>
 
@@ -84,7 +84,7 @@
                 <img src="{{asset('images/About/'.$gambar_2)}}" class="img-fluid-thumbnail" alt="Logo 2" width="150" height="150">
                 <div class="card-body">
                     <h6 class="card-title">Ketua Himpunan</h6>
-                    <p class="card-text">NIM</p>
+                    <p class="card-text">Nama</p>
                 </div>
             </div>
         </div>
@@ -98,7 +98,7 @@
                 <img src="{{asset('images/About/'.$gambar_2)}}" class="img-fluid-thumbnail" alt="Logo 2" width="150" height="150">
                 <div class="card-body">
                     <h6 class="card-title">Sekretaris Jendral</h6>
-                    <p class="card-text">NIM</p>
+                    <p class="card-text">Nama</p>
                 </div>
             </div>
         </div>
