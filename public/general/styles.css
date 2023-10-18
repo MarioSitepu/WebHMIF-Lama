@@ -49,7 +49,7 @@ a:hover {
 .bg-home {
     position: absolute;
     width: 100%;
-    top: 80%;
+    top: 500px;
     left: 50%;
     transform: translate(-50%, -50%);
 }
