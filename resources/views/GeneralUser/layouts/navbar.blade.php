@@ -21,6 +21,7 @@
                         <li><a href="{{ url('article') }}">Artikel</a></li>
                         <li><a href="{{ url('career') }}">Pekerjaan</a></li>
                         <li><a href="{{ url('beasiswa') }}">Beasiswa</a></li>
+                        <li><a href="{{ url('magang-hmif') }}">Magang Staf HMIF</a></li>
                     </ul>
                 </li>
                 <li><a class="nav-link scrollto" href="#footer">Kontak</a></li>

@@ -26,6 +26,7 @@ use App\Http\Controllers\UserSpaces\CareerGeneralController;
 use App\Http\Controllers\UserSpaces\MinistryGeneralController;
 use App\Http\Controllers\UserSpaces\ScholarshipGeneralController;
 use App\Http\Controllers\UserSpaces\ArticleGeneralController;
+use App\Http\Controllers\UserSpaces\InternGeneralController;
 
 date_default_timezone_set('Asia/Jakarta');
 
@@ -50,8 +51,11 @@ Route::get('/career/detail/{id}', [CareerGeneralController::class, 'detail'])->n
 Route::get('/beasiswa/{key?}', [ScholarshipGeneralController::class, 'index'])->name('scholarship');
 Route::get('/beasiswa/detail/{id}', [ScholarshipGeneralController::class, 'detail'])->name('detail_scholarship');
 
+Route::get('/magang-hmif', [InternGeneralController::class, 'index'])->name('magang-hmif');
+
 Route::get('/teleportasi', [LoginController::class, 'showLoginForm'])->name('login');
 Route::post('/teleportasi', [LoginController::class, 'login'])->name('login');
+
 
 // Route::get('/alumni', [AlumniGeneralController::class, 'index'])->name('alumni');
 // Route::get('/alumni/{id}', [AlumniGeneralController::class, 'detail'])->name('detail_alumni');
