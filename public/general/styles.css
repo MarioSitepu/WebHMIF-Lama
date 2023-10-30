@@ -58,16 +58,32 @@ a:hover {
     width: 100%;
 }
 
-#button-magang {
-    background-color: #cccbf0;
+#button-primary {
+    background-color: #cbf0cb;
     border-radius: 8px;
-    width: 20%;
+    width: 24%;
 }
 
-#button-magang:hover {
-    background-color: #0300aa;
+#button-primary:hover {
+    background-color: #00AE5B;
     color: white;
+}
+
+#button-all-outline {
+    background-color: #f0e7cb;
     border-radius: 8px;
+    width: 24%;
+}
+
+#button-all-outline:hover {
+    border: none;
+    background-color: #aa8200;
+    color: white;
+}
+
+#button-all-outline:active {
+    border: none;
+    background-color: #aa5b00;
 }
 
 @media all and (min-width: 768px) {
@@ -106,7 +122,7 @@ a:hover {
     transition: all 0.5s;
     z-index: 997;
     height: 86px;
-    box-shadow: 0px 2px 15px rgba(0, 0, 0, 0.1);
+    /* box-shadow: 0px 2px 15px rgba(0, 0, 0, 0.1); */
 }
 #header.fixed-top {
     height: 70px;
@@ -514,7 +530,7 @@ a:hover {
 
 footer {
     margin-top: 70px;
-    background-color: #277bfb;
+    background-color: #00AE5B;
     padding-top: 59px;
     padding-bottom: 16px;
     height: 100%;
@@ -532,23 +548,19 @@ footer ul li {
 }
 
 footer a {
-    color: #dadada;
+    color: #d4f0c3;
     padding: 5px 0;
     text-decoration: none;
     display: inline-block;
 }
 
 footer a:hover {
-    color: #0300aa;
+    color: #ffffff;
     text-decoration: underline;
 }
 
 footer p {
-    color: #fff;
-}
-
-hr.solid {
-    border: 1px solid white;
+    color: #ffffff;
 }
 
 /* Article */

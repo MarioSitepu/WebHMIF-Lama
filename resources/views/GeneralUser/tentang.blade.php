@@ -4,9 +4,9 @@
 @endsection
 
 @section('content')
-    <div class="d-none d-sm-block">
+    {{-- <div class="d-none d-sm-block">
         <object data="{{asset('/images/bg-line-shape.svg')}}" type="image/svg+xml" class="bg-home"></object>
-    </div>
+    </div> --}}
 
     {{-- content about HMIF --}}
     <section class="container position-relative" style="margin-top: 100px;">

@@ -40,7 +40,7 @@
             </div>
 
             <div class="row mt-3 ">
-                <hr>
+                <hr style="border: 1px solid #ffffff;">
                 <div class="col-12">
                     <p>© Copyright ©2021 | Himpunan Mahasiswa Informatika ITERA</p>
                 </div>
