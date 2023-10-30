@@ -11,7 +11,10 @@
 
     {{-- TENTANG KABINET --}}
     <section class="container position-relative text-center" style="margin-top: 100px;">
-        <p class="h1 text-center fa-w-1 mt-5 mb-5">Tentang Kabinet Nawasena</p>
+
+        <h2 class="section-title mt-5 mb-5 text-center">
+            Tentang Kabinet Nawasena
+        </h2>
 
         {{-- KABINET NAWASENA --}}
         <div class="card d-flex mb-3 p-5 text-center">
@@ -130,7 +133,7 @@
 
                 <div class="collapse mt-4" id="Organigram_Dinamis">
                     <div class="card card-body">
-                        <img src="{{ asset('images/Kabinet/struktur_dummy.png') }}" style="z-index: 1; position: relative;">
+                        <img src="{{ asset('images/Kabinet/ORGANIGRAM_DINAMIS.png') }}" style="z-index: 1; position: relative;">
                     </div>
                 </div>
             </div>

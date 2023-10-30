@@ -698,6 +698,22 @@ hr.new5 {
     font-family: "Poppins";
 }
 
+@media screen and (max-width: 1000px) {
+    .search-bar__search-input {
+        width: 230px;
+    }
+    #button-primary {
+        width: 80%;
+    }
+    #button-primary {
+        width: 80%;
+    }
+
+    #button-all-outline {
+        width: 80%;
+    }
+}
+
 @media screen and (max-width: 768px) {
     footer ul li {
         width: 100%;
@@ -713,7 +729,14 @@ hr.new5 {
     .search-bar__search-input {
         width: 230px;
     }
-    #button-magang {
+    #button-primary {
+        width: 90%;
+    }
+    #button-primary {
+        width: 90%;
+    }
+
+    #button-all-outline {
         width: 90%;
     }
 }

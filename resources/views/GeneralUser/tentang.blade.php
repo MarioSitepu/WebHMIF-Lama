@@ -8,22 +8,27 @@
         <object data="{{asset('/images/bg-line-shape.svg')}}" type="image/svg+xml" class="bg-home"></object>
     </div> --}}
 
-    {{-- content about HMIF --}}
-    <section class="container position-relative" style="margin-top: 100px;">
-        <p class="h1 text-center fa-w-1 mt-5 mb-5">Tentang HMIF ITERA</p>
+    {{-- TENTANG HMIF --}}
+    <section class="container position-relative text-center" style="margin-top: 100px;">
+        <h2 class="section-title mt-5 mb-5 text-center">
+            Tentang HMIF ITERA
+        </h2>
+
         {{-- Bagian "HMIF ITERA" --}}
-        <div class="card mb-3 p-5">
-            <div class="row g-0">
+        <div class="card d-flex mb-3 p-5 text-center">
+            <div class="row">
+
                 {{-- Image HMIF Logo --}}
                 <div class="col-md-4 text-center">
                     <img src="{{asset('images/About/'.$gambar_1)}}" alt="Logo 1" width="214" height="214">
                 </div>
+
                 {{-- Card Text --}}
                 <div class="col-md-8">
                     <div class="card-body">
-                        <h5 class="card-title fw-bold">HMIF ITERA</h5>
+                        <h5 class="card-title fw-bold text-start">HMIF ITERA</h5>
                         <hr style="max-width: 60px;">
-                        <p class="card-text">{{$deskripsi}}</p>
+                        <p class="text-start">{{$deskripsi}}</p>
                     </div>
                 </div>
             </div>
@@ -35,14 +40,14 @@
                 {{-- Card Text --}}
                 <div class="col-md-8">
                     <div class="card-body">
-                        <h5 class="card-title fw-bold">Sejarah HMIF ITERA</h5>
+                        <h5 class="card-title fw-bold text-start">Sejarah HMIF ITERA</h5>
                         <hr style="max-width: 60px;">
-                        <p class="card-text">{{$sejarah}}</p>
+                        <p class="text-start">{{$sejarah}}</p>
                     </div>
                 </div>
-                {{-- Image HMIF Logo --}}
+                {{-- Image HMEI --}}
                 <div class="col-md-4 text-center">
-                    <img src="{{asset('images/About/'.$gambar_2)}}" alt="Logo 2" width="214" height="214">
+                    <img src="{{asset('images/logo_hmei.png')}}" alt="Logo 2" width="214">
                 </div>
             </div>
         </div>
