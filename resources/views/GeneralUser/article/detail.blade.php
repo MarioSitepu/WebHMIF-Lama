@@ -28,7 +28,7 @@
             </div>
         </div>
 
-        <div class="row content-article" style="display:">
+        <div class="row content-article" style="display:flex; width: 100%;">
             <div class="row d-flex justify-content-center">
                 <div class="col-12">
                     <h1 class="text-center">{{$article->judul}}</h1>
@@ -78,8 +78,8 @@
                 </div>
             </div>
 
-            <div class="row d-flex justify-content-center g-0">
-                <div class="col" style="position: relative;
+            <div class="row d-flex justify-content-center g-0 mt-5">
+                <div class="col" style="position: relative; overflow-y: hidden;>
                 word-wrap: break-word;">
                     {!! $article->content !!}
 
