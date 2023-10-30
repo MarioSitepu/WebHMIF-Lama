@@ -54,9 +54,14 @@ a:hover {
     transform: translate(-50%, -50%);
 }
 
+.button-container {
+    width: 100%;
+}
+
 #button-magang {
     background-color: #cccbf0;
     border-radius: 8px;
+    width: 20%;
 }
 
 #button-magang:hover {
@@ -696,6 +701,9 @@ hr.new5 {
     .search-bar__search-input {
         width: 230px;
     }
+    #button-magang {
+        width: 90%;
+    }
 }
 .search-bar__close-icon .far {
     margin-right: 17px;
@@ -706,6 +714,7 @@ hr.new5 {
 .search-bar__close-icon .far:hover {
     cursor: pointer;
 }
+
 @media screen and (max-width: 576px) {
     .search-bar {
         width: 280px;

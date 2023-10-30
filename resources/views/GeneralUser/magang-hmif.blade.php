@@ -23,11 +23,13 @@
                 </div>
             </div> <!-- / .row -->
         </div>
-        <div class="mt-5 d-flex justify-content-center">
-            <a href="" class="border-0 p-3 w-100 text-center" id=button-magang>Daftar Staf Magang</a>
-        </div>
-        <div class="mt-5 d-flex justify-content-center">
-            <a href="" class="border-0 p-3 w-100 text-center" id=button-magang>Handbook dan Jobdesk</a>
+        <div class="button-container">
+            <div class="mt-5 d-flex justify-content-center">
+                <a href="" class="border-0 p-3 text-center" id=button-magang>Daftar Staf Magang</a>
+            </div>
+            <div class="mt-5 d-flex justify-content-center">
+                <a href="" class="border-0 p-3 text-center" id=button-magang>Handbook dan Jobdesk</a>
+            </div>
         </div>
     </section>
 @endsection
