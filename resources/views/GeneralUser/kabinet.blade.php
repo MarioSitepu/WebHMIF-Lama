@@ -97,7 +97,7 @@
         <img src="{{ asset('images/Vector.png') }}" style="z-index: 1; position: relative;" class="mb-3">
 
         {{-- KABINET SEBELUMNYA --}}
-        <div class="card border-0 mb-3 p-4 text-center">
+        <div class="card mb-3 p-4 text-center">
             <div class="col d-flex justify-content-center">
                 <h5 class="card-title fw-bold">Kabinet Sebelumnya</h5><br>
             </div><br>
